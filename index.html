@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cryptography & Identity — Study Hub</title>
+  <meta name="description" content="Self-paced, source-backed guided study sites for key management cryptography and authentication/authorization." />
+  <style>
+    :root {
+      --bg:#0f1115; --panel:#171a21; --panel2:#1e222c; --text:#e6e8ee; --muted:#9aa3b2;
+      --accent:#6ea8fe; --accent2:#7ee0c0; --border:#2a2f3a; --shadow:0 2px 10px rgba(0,0,0,.35);
+    }
+    @media (prefers-color-scheme: light){:root{--bg:#f6f7f9;--panel:#fff;--panel2:#f0f2f6;--text:#1b1f27;--muted:#5a6474;--accent:#2563eb;--accent2:#0d9488;--border:#e2e6ee;--shadow:0 1px 6px rgba(20,30,60,.08)}}
+    *{box-sizing:border-box} html,body{margin:0;padding:0}
+    body{background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    .wrap{max-width:860px;margin:0 auto;padding:56px 24px 90px}
+    h1{font-size:30px;margin:0 0 6px} .sub{color:var(--muted);font-size:18px;margin:0 0 28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:10px 0 30px}
+    .card{display:block;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:22px;color:var(--text);box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease}
+    .card:hover{transform:translateY(-3px);border-color:var(--accent);text-decoration:none}
+    .card h2{margin:0 0 6px;font-size:20px} .tag{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+    .card p{color:var(--muted);font-size:14.5px;margin:8px 0 0}
+    .card .go{display:inline-block;margin-top:14px;font-weight:600;color:var(--accent)}
+    h3{font-size:16px;margin:30px 0 8px;border-bottom:1px solid var(--border);padding-bottom:6px}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    ul{padding-left:20px} li{margin:5px 0}
+    .note{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--accent2);border-radius:8px;padding:12px 14px;color:var(--muted);font-size:14px;margin-top:24px}
+    code{background:var(--panel2);border:1px solid var(--border);border-radius:5px;padding:1px 6px;font:13px/1.4 Menlo,Monaco,Consolas,monospace}
+    footer{margin-top:40px;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Cryptography &amp; Identity — Study Hub</h1>
+    <p class="sub">Self-paced, source-backed guided study. No build step, no server required — just open and learn. Progress is saved per-site in your browser.</p>
+
+    <div class="grid">
+      <a class="card" href="sites/kms-cryptography/index.html">
+        <div class="tag">Track 1</div>
+        <h2>Key Management Cryptography</h2>
+        <p>Provable-security foundations → applied primitives → NIST standards → HSM/TEE → threshold/DKG/transparency/PQC. Reading list, research topics, blog prompts.</p>
+        <span class="go">Open track →</span>
+      </a>
+      <a class="card" href="sites/authn-authz/index.html">
+        <div class="tag">Track 2</div>
+        <h2>Authentication &amp; Authorization</h2>
+        <p>Formal definitions → AKE → FIDO2/passkeys → OAuth/OIDC/SAML → access-control models → authz at scale → privacy-preserving identity. Reading list, research topics, blog prompts.</p>
+        <span class="go">Open track →</span>
+      </a>
+    </div>
+
+    <h3>Written notes (Markdown)</h3>
+    <ul>
+      <li><a href="notes/kms-cryptography-curriculum.md">KMS cryptography curriculum</a></li>
+      <li><a href="notes/kms-stage5-distributed-trust-reading-list.md">Distributed-trust annotated reading list (KMS Stage 5)</a></li>
+    </ul>
+
+    <div class="note">
+      <strong>Tip:</strong> everything works by double-clicking this file (<code>file://</code>). The only online dependency is the Mermaid diagram library (loaded from a CDN); all text, links, navigation, and progress tracking work fully offline. To serve locally instead, run <code>./serve.sh</code> (or <code>python3 -m http.server</code>) and open <code>http://localhost:8000</code>. See <code>README.md</code> to publish it for access from any device.
+    </div>
+
+    <footer>
+      Source links in each track were verified on 2026-12-19. Cited standards, papers, and specifications remain the property of their respective authors/organizations. This hub is personal study material.
+    </footer>
+  </div>
+</body>
+</html>
